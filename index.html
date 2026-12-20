@@ -134,6 +134,12 @@
   }
   .pain-dot.selected{background:var(--navy);border-color:var(--navy);color:#fff;transform:scale(1.12);}
   .pain-scale-labels{display:flex;justify-content:space-between;font-size:10.5px;color:var(--muted);margin-top:6px;}
+  .pain-scale-labels.ends{gap:10px;font-size:12.5px;font-weight:700;color:var(--text);margin:0 0 8px;}
+  .pain-scale-labels.ends span:last-child{text-align:right;}
+  /* --bad: 0 (good, green) .. 10 (bad, red) so the colours read the same on every 0-10 item */
+  .ikdc-q .pain-dot{border-color:hsl(calc(140 - var(--bad) * 14), 55%, 45%);color:hsl(calc(140 - var(--bad) * 14), 55%, 32%);}
+  .ikdc-q .pain-dot.selected{background:hsl(calc(140 - var(--bad) * 14), 55%, 40%);border-color:transparent;color:#fff;}
+  .pain-scale-pick{margin-top:8px;font-size:12.5px;font-weight:700;color:var(--navy);background:#EEF2F8;border-radius:8px;padding:6px 10px;}
   .checkin-validation{font-size:12px;color:var(--danger);margin-top:10px;min-height:14px;}
   .card .primary-btn{margin-top:14px;}
 
