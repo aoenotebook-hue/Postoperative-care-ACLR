@@ -323,9 +323,10 @@ en: {
   ikdcStiffOptions:["Not at all","Mildly","Moderately","Very","Extremely"],
   ikdcDiffOptions:["No difficulty at all","Minimal difficulty","Moderate difficulty","Extreme difficulty","Unable to do"],
   ikdcLockOptions:["No","Yes"],
+  ikdcPicked:(n, end)=>`You chose ${n} (0 = ${end[0]}, 10 = ${end[1]})`,
   ikdcVasLabels:{
-    q2:["Constant pain","Never"],
-    q3:["Worst pain imaginable","No pain"],
+    q2:["Never","Constant pain"],
+    q3:["No pain","Worst pain imaginable"],
     q10a:["Unable to perform daily activities","Normal, excellent function"],
     q10b:["Unable to perform daily activities","Normal, excellent function"]
   },
@@ -825,9 +826,10 @@ th: {
   ikdcStiffOptions:["ไม่เลย","เล็กน้อย","ปานกลาง","มาก","มากที่สุด"],
   ikdcDiffOptions:["ไม่ลำบากเลย","ลำบากเล็กน้อย","ลำบากปานกลาง","ลำบากมาก","ทำไม่ได้"],
   ikdcLockOptions:["ไม่มี","มี"],
+  ikdcPicked:(n, end)=>`ท่านเลือก ${n} (0 = ${end[0]}, 10 = ${end[1]})`,
   ikdcVasLabels:{
-    q2:["ปวดตลอดเวลา","ไม่เคยปวดเลย"],
-    q3:["ปวดมากที่สุดเท่าที่เคยเป็น","ไม่ปวดเลย"],
+    q2:["ไม่เคยปวดเลย","ปวดตลอดเวลา"],
+    q3:["ไม่ปวดเลย","ปวดมากที่สุดเท่าที่เคยเป็น"],
     q10a:["ทำกิจวัตรประจำวันไม่ได้เลย","ปกติ ใช้งานได้ดีเยี่ยม"],
     q10b:["ทำกิจวัตรประจำวันไม่ได้เลย","ปกติ ใช้งานได้ดีเยี่ยม"]
   },
@@ -1671,15 +1673,22 @@ function ikdcOptionRow(item){
     ).join('');
     return `<div class="ikdc-q" id="ikdc-q-${item.id}"><div class="ikdc-q-label">${c.ikdcLabels[item.id]}</div>${rows}</div>`;
   }
-  // vas10 / func10 — 0..10 scale, reuses the pain-dot look
+  // vas10 / func10 — 0..10 scale. Pain items (vas10) are SHOWN like the
+  // hospital pain score patients know — 0 = no pain, 10 = worst — as on the
+  // official IKDC form. They are STORED with 10 = best (value = 10 - shown),
+  // so scoring, suggestions, the sheet and earlier results are unchanged.
   const endLabels = c.ikdcVasLabels[item.id];
-  const dots = Array.from({length:11}, (_,i)=>
-    `<div class="pain-dot ${sel===i?'selected':''}" data-action="select-ikdc-option" data-id="${item.id}" data-value="${i}">${i}</div>`
+  const painItem = item.scale === 'vas10';
+  const stored = n => painItem ? 10 - n : n;
+  const shownSel = typeof sel === 'number' ? (painItem ? 10 - sel : sel) : null;
+  const dots = Array.from({length:11}, (_,n)=>
+    `<div class="pain-dot ${shownSel===n?'selected':''}" style="--bad:${painItem ? n : 10 - n}" data-action="select-ikdc-option" data-id="${item.id}" data-value="${stored(n)}">${n}</div>`
   ).join('');
   return `<div class="ikdc-q" id="ikdc-q-${item.id}">
     <div class="ikdc-q-label">${c.ikdcLabels[item.id]}</div>
+    <div class="pain-scale-labels ends"><span>0 = ${endLabels[0]}</span><span>10 = ${endLabels[1]}</span></div>
     <div class="pain-scale">${dots}</div>
-    <div class="pain-scale-labels"><span>${endLabels[0]}</span><span>${endLabels[1]}</span></div>
+    ${shownSel !== null ? `<div class="pain-scale-pick">${c.ikdcPicked(shownSel, endLabels)}</div>` : ''}
   </div>`;
 }
 function ikdcFormHtml(){
