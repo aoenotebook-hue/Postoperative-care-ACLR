@@ -34,6 +34,12 @@ look before spending credits on the rest.
 - `acl_anatomy`: **approved by the doctor, 25 Dec 2026.** Use `images/acl_anatomy.jpg` as the
   reference image for `acl_graft` and `graft_healing`, so all anatomy shares this look.
 
+**Reviewed clips (25 Dec 2026).** Movement checked in the cloud session, all good:
+`acl_anatomy`, `p2_3`, `heel_prop`, `p1_1`, `p1_3`, `p1_4`, `p1_8`, `p2_2`, `p2_6`, `positioning_sleep`, `pre_2`, `pre_5`, `showering`, `swelling_ice`.
+
+**Batch A still to make:** `acl_graft`, `graft_healing`, `acl_care`, `pre_1`, `pre_3`, `pre_4`, `pre_6`, `p1_2`, `p1_5`, `p1_6`, `p1_7`, `p2_1`, `p2_4`, `p2_5`, `p2_7`, `p2_8`, `crutches_weightbearing`, `brace`, `blood_clots`, `meniscus_repair`.
+Start with `pre_3`, which is still the faulty pilot.
+
 ## Budget
 
 | Batch | Clips | Credits |
