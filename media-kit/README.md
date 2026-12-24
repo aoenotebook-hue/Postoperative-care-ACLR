@@ -27,12 +27,12 @@ an *ingredient* (reference image) instead of a start frame.
 **Make the pilot first:** `p2_3`, `pre_3`, `acl_anatomy`. Get the doctor's approval of the
 look before spending credits on the rest.
 
-**Pilot status (25 Dec 2026), awaiting the doctor's approval:**
+**Pilot status (25 Dec 2026):**
 
 - `p2_3`: movement, character and room match the prompt.
 - `pre_3`: **redo**. The heel lifts off the mat while the leg straightens (about seconds 6-7).
-- `acl_anatomy`: ligament direction and tear look right for a right knee. It looks painted
-  rather than photographic, and the menisci look like closed rings; the doctor decides.
+- `acl_anatomy`: **approved by the doctor, 25 Dec 2026.** Use `images/acl_anatomy.jpg` as the
+  reference image for `acl_graft` and `graft_healing`, so all anatomy shares this look.
 
 ## Budget
 
