@@ -27,6 +27,13 @@ an *ingredient* (reference image) instead of a start frame.
 **Make the pilot first:** `p2_3`, `pre_3`, `acl_anatomy`. Get the doctor's approval of the
 look before spending credits on the rest.
 
+**Pilot status (25 Dec 2026), awaiting the doctor's approval:**
+
+- `p2_3`: movement, character and room match the prompt.
+- `pre_3`: **redo**. The heel lifts off the mat while the leg straightens (about seconds 6-7).
+- `acl_anatomy`: ligament direction and tear look right for a right knee. It looks painted
+  rather than photographic, and the menisci look like closed rings; the doctor decides.
+
 ## Budget
 
 | Batch | Clips | Credits |
@@ -88,14 +95,14 @@ Prompt = the movement below + the matching text block above.
 | `acl_care` | L | Same woman, three gentle dissolves: heel prop, walking unaided, easy jog (the only clip with scene changes) |
 | `pre_1` | L | Leg flat, nothing under the knee. Thigh tightens, kneecap slides up, back of knee presses down; hold 5 seconds; relax |
 | `pre_2` | L | Heel on a rolled towel, nothing under the knee; the knee slowly settles straight |
-| `pre_3` | L | Lying on back, heel slides toward the buttock, pauses, slides out to fully straight |
+| `pre_3` | L | Lying on back, heel slides toward the buttock, pauses, slides out to fully straight. **The heel stays touching the mat the whole time, in and out; the foot never lifts** |
 | `pre_4` | L | Other knee bent. Operated knee locked straight, leg lifts a hand's width to the height of the other knee, holds, lowers slowly |
 | `pre_5` | | Walks across the frame with short, even, symmetrical steps, no limp (does not loop) |
 | `pre_6` | | Walks toward camera with two crutches: crutches and operated leg together, then the good leg |
 | `p1_1` | L | Heel on towel, nothing under the knee; knee relaxes down to straight; thigh stays loose |
 | `p1_2` | L | As `pre_1`, with a small knee dressing |
 | `p1_3` | L | Foot points away, then pulls up toward the shin, four slow repetitions; knee stays still and straight |
-| `p1_4` | L | Heel slides to a gentle bend, no more than 90 degrees, then fully straight |
+| `p1_4` | L | Heel slides to a gentle bend, no more than 90 degrees, then fully straight. **The heel never leaves the couch** |
 | `p1_5` | L | Hinged brace on. Knee locked straight with no sag, leg lifts to the height of the other knee, holds, lowers |
 | `p1_6` | L | Knee straight and relaxed. Her own fingertips glide the kneecap up, down, then side to side, small movements |
 | `p1_7` | | Two crutches and brace; even steps, heel lands with the knee fully straight |
@@ -168,5 +175,5 @@ It checks names and length, removes sound, compresses, and overwrites the old fi
 the same name in `videos/` or `images/`. Commit on a branch, never on `main`; the doctor
 watches every clip in the preview before merging.
 
-`acl_anatomy`, `acl_care`, `acl_graft` and `graft_healing` clips also need a video slot in
-the "About Your ACL Injury" card, which today shows pictures only.
+The "About Your ACL Injury" card plays `acl_anatomy.mp4`. Clips for `acl_care`, `acl_graft`
+and `graft_healing` still need a button there (copy the `about-acl-play` one in `index.html`).
