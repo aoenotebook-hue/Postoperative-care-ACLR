@@ -3,7 +3,7 @@ const CONTENT = {
 en: {
   appName:"Post-operative care for ACL reconstruction",
   dayLabel:"days since surgery", untilLabel:"days until surgery", editDate:"Edit your surgery details",
-  aboutAclTitle:"About Your ACL Injury",
+  aboutAclTitle:"About Your ACL Injury", aboutAclPlay:"Watch",
   aboutAclIntro:"A quick look at what actually happened inside the knee, and roughly what recovery looks like over time.",
   aboutAclAnatomyCaption:"The ACL runs through the centre of the knee and tears under a sudden twisting or pivoting force.",
   aboutAclCareCaption:"Recovery moves in stages — early rest and support, then walking unaided, then a gradual return to running.",
@@ -516,7 +516,7 @@ en: {
 th: {
   appName:"การดูแลหลังผ่าตัดสร้างเอ็นไขว้หน้า",
   dayLabel:"วันหลังผ่าตัด", untilLabel:"วันก่อนถึงวันผ่าตัด", editDate:"แก้ไขข้อมูลการผ่าตัดของท่าน",
-  aboutAclTitle:"รู้จักการบาดเจ็บเอ็นไขว้หน้าเข่าของท่าน",
+  aboutAclTitle:"รู้จักการบาดเจ็บเอ็นไขว้หน้าเข่าของท่าน", aboutAclPlay:"ดูวิดีโอ",
   aboutAclIntro:"ทำความเข้าใจคร่าว ๆ ว่าเกิดอะไรขึ้นภายในเข่า และเส้นทางการฟื้นตัวโดยรวมเป็นอย่างไร",
   aboutAclAnatomyCaption:"เอ็นไขว้หน้าอยู่กลางข้อเข่า และมักฉีกขาดจากแรงบิดหรือหมุนเข่าอย่างกะทันหัน",
   aboutAclCareCaption:"การฟื้นตัวเป็นไปทีละขั้น เริ่มจากพักและใช้อุปกรณ์ช่วยพยุง ตามด้วยเดินได้เอง และค่อย ๆ กลับไปวิ่งในที่สุด",
@@ -2572,6 +2572,7 @@ const ACTIONS = {
   'open-ikdc-form':    ds => openIkdcForm(ds.key),
   'select-ikdc-option':ds => selectIkdcOption(ds.id, Number(ds.value)),
   'open-media':        ds => maybeOpenMedia(ds.kind, ds.key),
+  'play-about':        ds => openVideoModalGeneric(ds.key, CONTENT[STATE.lang].aboutAclTitle),
   'toggle-acc':        ds => toggleAcc(Number(ds.idx)),
   'select-ex-phase':   ds => selectExPhase(Number(ds.idx)),
   'toggle-exercise':   ds => toggleExercise(ds.id),
