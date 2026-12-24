@@ -37,7 +37,25 @@ look before spending credits on the rest.
 **Reviewed clips (25 Dec 2026).** Movement checked in the cloud session, all good:
 `acl_anatomy`, `p2_3`, `heel_prop`, `p1_1`, `p1_3`, `p1_4`, `p1_8`, `p2_2`, `p2_6`, `positioning_sleep`, `pre_2`, `pre_3`, `pre_5`, `showering`, `swelling_ice`.
 
-**Batch A still to make:** `acl_graft`, `graft_healing`, `acl_care`, `pre_1`, `pre_4`, `pre_6`, `p1_2`, `p1_5`, `p1_6`, `p1_7`, `p2_1`, `p2_4`, `p2_5`, `p2_7`, `p2_8`, `crutches_weightbearing`, `brace`, `blood_clots`, `meniscus_repair`.
+**Made, waiting for the doctor's check (7).** In the Flow project, not yet in the app. Do not
+remake these unless the doctor rejects them:
+
+- `pre_1`, `p1_2`: the knee rises a little before it presses down.
+- `p1_5`: the foot goes higher than the other knee.
+- `p1_6`: the kneecap movement is hard to see.
+- `pre_6`, `p1_7`, `crutches_weightbearing`: check the order of crutches and legs.
+
+**Batch A to redo (7):**
+
+- `pre_4`, `p2_8`: the moving leg swaps partway.
+- `p2_1`: the whole leg drops from the hip.
+- `p2_4`: the leg kicks forward.
+- `p2_5`: she never steps up.
+- `p2_7`: short balance, then she switches feet.
+- `meniscus_repair`: the knee never bends.
+
+**Batch A still to make (5):** `acl_graft`, `graft_healing`, `acl_care`, `brace`, `blood_clots`.
+Their start and end stills are ready in the Flow project.
 
 ## Budget
 
