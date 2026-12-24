@@ -2053,7 +2053,7 @@ function careMediaBlock(key, label){
     <div class="care-video" id="carevid-${key}" data-action="open-media" data-kind="care" data-key="${key}">
       <video class="care-video-el" muted preload="metadata" playsinline
         data-media-fig="carevid-${key}" data-media-key="${key}" data-media-imgclass="care-video-img" data-media-mode="remove"
-        src="videos/${key}.mp4"></video>
+        poster="images/${key}.jpg" src="videos/${key}.mp4"></video>
       <div class="care-video-play-badge">▶</div>
       <div class="care-video-caption-bar">${label||''}</div>
     </div>`;
@@ -2130,7 +2130,7 @@ function renderExerciseList(){
           <span class="ex-figure-fallback">${EX_ICONS[ex.id] || "🖼"}</span>
           <video class="ex-figure-video" muted preload="metadata" playsinline
             data-media-fig="fig-${ex.id}" data-media-key="${ex.id}" data-media-imgclass="ex-figure-image" data-media-mode="keep"
-            src="videos/${ex.id}.mp4"></video>
+            poster="images/${ex.id}.jpg" src="videos/${ex.id}.mp4"></video>
           <span class="ex-figure-play">▶</span>
         </div>
         <div class="ex-body" data-action="open-media" data-kind="ex" data-key="${ex.id}">
