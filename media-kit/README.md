@@ -37,15 +37,9 @@ look before spending credits on the rest.
 **Reviewed clips (25 Dec 2026).** Movement checked in the cloud session, all good:
 `acl_anatomy`, `p2_3`, `heel_prop`, `p1_1`, `p1_3`, `p1_4`, `p1_8`, `p2_2`, `p2_6`, `positioning_sleep`, `pre_2`, `pre_3`, `pre_5`, `showering`, `swelling_ice`.
 
-**Made, waiting for the doctor's check (7).** In the Flow project, not yet in the app. Do not
-remake these unless the doctor rejects them:
+**Approved and added to the app (25 Dec 2026):** `p1_5`, `p1_2`, `pre_1`, `pre_6`, `p1_6`.
 
-- `pre_1`, `p1_2`: the knee rises a little before it presses down.
-- `p1_5`: the foot goes higher than the other knee.
-- `p1_6`: the kneecap movement is hard to see.
-- `pre_6`, `p1_7`, `crutches_weightbearing`: check the order of crutches and legs.
-
-**Batch A to redo (7):**
+**Batch A to redo (9):**
 
 - `pre_4`, `p2_8`: the moving leg swaps partway.
 - `p2_1`: the whole leg drops from the hip.
@@ -53,6 +47,8 @@ remake these unless the doctor rejects them:
 - `p2_5`: she never steps up.
 - `p2_7`: short balance, then she switches feet.
 - `meniscus_repair`: the knee never bends.
+- `p1_7`: the braced leg slides backwards (about second 4.5).
+- `crutches_weightbearing`: she steps backwards with the braced leg (about second 9).
 
 **Batch A still to make (5):** `acl_graft`, `graft_healing`, `acl_care`, `brace`, `blood_clots`.
 Their start and end stills are ready in the Flow project.
