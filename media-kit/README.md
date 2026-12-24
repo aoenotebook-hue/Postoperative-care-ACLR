@@ -57,6 +57,9 @@ remake these unless the doctor rejects them:
 **Batch A still to make (5):** `acl_graft`, `graft_healing`, `acl_care`, `brace`, `blood_clots`.
 Their start and end stills are ready in the Flow project.
 
+**Hidden at the doctor's request (25 Dec 2026):** the old `p3_5` and `p6_4` clips showed the exercise
+wrongly and were deleted. The app shows their stills until correct clips are added.
+
 ## Budget
 
 | Batch | Clips | Credits |
