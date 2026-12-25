@@ -3,11 +3,11 @@ const CONTENT = {
 en: {
   appName:"Post-operative care for ACL reconstruction",
   dayLabel:"days since surgery", untilLabel:"days until surgery", editDate:"Edit your surgery details",
-  aboutAclTitle:"About Your ACL Injury",
+  aboutAclTitle:"About Your ACL Injury", aboutAclPlay:"Watch",
   aboutAclIntro:"A quick look at what actually happened inside the knee, and roughly what recovery looks like over time.",
   aboutAclAnatomyCaption:"The ACL runs through the centre of the knee and tears under a sudden twisting or pivoting force.",
   aboutAclCareCaption:"Recovery moves in stages — early rest and support, then walking unaided, then a gradual return to running.",
-  aboutAclAttribution:"Illustration: Assoc. Prof. Sorawut Thamyongkit, M.D. · from Easyortho",
+  aboutAclAttribution:"Knee picture: AI-generated, reviewed by the care team. Recovery picture: Assoc. Prof. Sorawut Thamyongkit, M.D. · from Easyortho",
   homeDisclaimer:"This app is a general guide only. Please confirm with your physician before starting any activity or exercise.",
   roadmapTitle:"Your Recovery Roadmap", todayTitle:"Today's Reminders",
   goalsTitle:"Goals After Surgery",
@@ -516,11 +516,11 @@ en: {
 th: {
   appName:"การดูแลหลังผ่าตัดสร้างเอ็นไขว้หน้า",
   dayLabel:"วันหลังผ่าตัด", untilLabel:"วันก่อนถึงวันผ่าตัด", editDate:"แก้ไขข้อมูลการผ่าตัดของท่าน",
-  aboutAclTitle:"รู้จักการบาดเจ็บเอ็นไขว้หน้าเข่าของท่าน",
+  aboutAclTitle:"รู้จักการบาดเจ็บเอ็นไขว้หน้าเข่าของท่าน", aboutAclPlay:"ดูวิดีโอ",
   aboutAclIntro:"ทำความเข้าใจคร่าว ๆ ว่าเกิดอะไรขึ้นภายในเข่า และเส้นทางการฟื้นตัวโดยรวมเป็นอย่างไร",
   aboutAclAnatomyCaption:"เอ็นไขว้หน้าอยู่กลางข้อเข่า และมักฉีกขาดจากแรงบิดหรือหมุนเข่าอย่างกะทันหัน",
   aboutAclCareCaption:"การฟื้นตัวเป็นไปทีละขั้น เริ่มจากพักและใช้อุปกรณ์ช่วยพยุง ตามด้วยเดินได้เอง และค่อย ๆ กลับไปวิ่งในที่สุด",
-  aboutAclAttribution:"ภาพ: รศ. นพ. สรวุฒิ ธรรมยงค์กิจ · จาก Easyortho",
+  aboutAclAttribution:"ภาพข้อเข่า: สร้างด้วย AI และตรวจสอบโดยทีมผู้ดูแล ภาพการฟื้นตัว: รศ. นพ. สรวุฒิ ธรรมยงค์กิจ · จาก Easyortho",
   homeDisclaimer:"แอปนี้เป็นเพียงคำแนะนำทั่วไป กรุณาปรึกษาแพทย์ของท่านก่อนเริ่มกิจกรรมหรือการออกกำลังกายใด ๆ",
   roadmapTitle:"เส้นทางการฟื้นตัวของท่าน", todayTitle:"สิ่งที่ควรทำวันนี้",
   goalsTitle:"เป้าหมายหลังผ่าตัด",
@@ -2053,7 +2053,7 @@ function careMediaBlock(key, label){
     <div class="care-video" id="carevid-${key}" data-action="open-media" data-kind="care" data-key="${key}">
       <video class="care-video-el" muted preload="metadata" playsinline
         data-media-fig="carevid-${key}" data-media-key="${key}" data-media-imgclass="care-video-img" data-media-mode="remove"
-        src="videos/${key}.mp4"></video>
+        poster="images/${key}.jpg" src="videos/${key}.mp4"></video>
       <div class="care-video-play-badge">▶</div>
       <div class="care-video-caption-bar">${label||''}</div>
     </div>`;
@@ -2130,7 +2130,7 @@ function renderExerciseList(){
           <span class="ex-figure-fallback">${EX_ICONS[ex.id] || "🖼"}</span>
           <video class="ex-figure-video" muted preload="metadata" playsinline
             data-media-fig="fig-${ex.id}" data-media-key="${ex.id}" data-media-imgclass="ex-figure-image" data-media-mode="keep"
-            src="videos/${ex.id}.mp4"></video>
+            poster="images/${ex.id}.jpg" src="videos/${ex.id}.mp4"></video>
           <span class="ex-figure-play">▶</span>
         </div>
         <div class="ex-body" data-action="open-media" data-kind="ex" data-key="${ex.id}">
@@ -2572,6 +2572,7 @@ const ACTIONS = {
   'open-ikdc-form':    ds => openIkdcForm(ds.key),
   'select-ikdc-option':ds => selectIkdcOption(ds.id, Number(ds.value)),
   'open-media':        ds => maybeOpenMedia(ds.kind, ds.key),
+  'play-about':        ds => openVideoModalGeneric(ds.key, CONTENT[STATE.lang].aboutAclTitle),
   'toggle-acc':        ds => toggleAcc(Number(ds.idx)),
   'select-ex-phase':   ds => selectExPhase(Number(ds.idx)),
   'toggle-exercise':   ds => toggleExercise(ds.id),
