@@ -69,8 +69,8 @@ length, size in pixels, whether any allowance or limit was shown, and minutes ta
   other foot stayed on the mat. It rose a little too high first; that part is not used.
 - The final clip is edited from take 2: the lowering played backwards, a hold, then the lowering.
 - **Lesson:** start from the picture that shows the exercise position, and ask for one movement only.
-- Flow's Generate button did not respond to remote control, so start pictures come from the app's own
-  stills, widened to 16:9.
+- Flow's Generate button does not respond to remote control. Set up the prompt, shape and reference
+  remotely, then the doctor presses the arrow. Check for 0 credits each time.
 
 ### Vids batch 1 (1 Jan 2027), waiting for the doctor's check
 
@@ -88,7 +88,9 @@ the part of the take that was right.
 
 - `p2_4`: the still is wrong. The band is fixed behind her, so it pulls the knee straight. It must be
   fixed in front of her, pulling the knee forward.
-- `meniscus_repair`, `brace`, `blood_clots`, `acl_care`: replace the still as listed below.
+- `meniscus_repair`, `brace`, `blood_clots`: replace the still as listed below.
+- `acl_care`: new still done, joined from `heel_prop`, `pre_5` and `p4_1`. Join its clip from the
+  same three clips once `p4_1` has one, so it needs no Vids allowance.
 - `acl_graft`, `graft_healing`: no picture yet.
 
 ## Settings (Flow clips, only if the doctor goes back to Flow)
