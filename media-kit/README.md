@@ -60,7 +60,7 @@ clip in the Gemini app with the same picture and prompt. Save as `media-kit/test
 length, size in pixels, whether any allowance or limit was shown, and minutes taken. Delete
 `media-kit/test/` once a tool is chosen.
 
-**Result, Google Vids (1 Jan 2027), waiting for the doctor's choice:**
+**Result, Google Vids (1 Jan 2027). The doctor chose Vids for the remaining clips:**
 
 - Model Omni, 1280x720, 24 fps, 10.03 seconds, no black bars, no visible watermark. Each clip took
   one to three minutes and used "10s" of the Vids allowance. No credits. The total left is not shown.
@@ -71,6 +71,25 @@ length, size in pixels, whether any allowance or limit was shown, and minutes ta
 - **Lesson:** start from the picture that shows the exercise position, and ask for one movement only.
 - Flow's Generate button did not respond to remote control, so start pictures come from the app's own
   stills, widened to 16:9.
+
+### Vids batch 1 (1 Jan 2027), waiting for the doctor's check
+
+In `videos/`: `pre_4`, `p2_8`, `p2_1`, `p2_5`, `p2_7`, `p1_7`, `crutches_weightbearing`.
+Start pictures are in `start/`. `p1_7`, `crutches_weightbearing` and `p2_1` used a retake that
+started from a frame of the first take. Most clips are edited (reversed, repeated or slowed) from
+the part of the take that was right.
+
+- Standing shots: set **Portrait** before generating. Landscape cuts off the head and feet.
+- Click "Generation settings" to see the allowance: 80 seconds left after this batch. It is shared
+  with other Vids work on the same account.
+- Crutch walking: check that the crutches move with the *braced* leg, not the good leg.
+
+**Still to make, each needs a new or corrected picture first:**
+
+- `p2_4`: the still is wrong. The band is fixed behind her, so it pulls the knee straight. It must be
+  fixed in front of her, pulling the knee forward.
+- `meniscus_repair`, `brace`, `blood_clots`, `acl_care`: replace the still as listed below.
+- `acl_graft`, `graft_healing`: no picture yet.
 
 ## Settings (Flow clips, only if the doctor goes back to Flow)
 
