@@ -84,14 +84,18 @@ the part of the take that was right.
   with other Vids work on the same account.
 - Crutch walking: check that the crutches move with the *braced* leg, not the good leg.
 
-**Still to make, each needs a new or corrected picture first:**
+**New pictures (1 Jan 2027), waiting for the doctor's check.** Start pictures are in `start/`:
 
-- `p2_4`: the still is wrong. The band is fixed behind her, so it pulls the knee straight. It must be
-  fixed in front of her, pulling the knee forward.
-- `meniscus_repair`, `brace`, `blood_clots`: replace the still as listed below.
-- `acl_care`: new still done, joined from `heel_prop`, `pre_5` and `p4_1`. Join its clip from the
-  same three clips once `p4_1` has one, so it needs no Vids allowance.
-- `acl_graft`, `graft_healing`: no picture yet.
+- `p2_4`: the band is now fixed in front of her and pulls the knee forward.
+- `brace`: one finger under a lower strap, hands off the hinge.
+- `blood_clots`: heel on a towel, nothing under the knee.
+- `meniscus_repair`: sitting, braced knee slightly bent, crutches beside her.
+- `acl_care`: joined from `heel_prop`, `pre_5` and `p4_1`. Join its clip from the same three clips
+  once `p4_1` has one, so it needs no Vids allowance.
+
+**Still to make:** `acl_graft` and `graft_healing`. Flow stopped with "You've reached your usage
+limit. Please try again later". Do not upgrade; try another day. Flow pictures cost 0 credits but
+still have a limit: it stopped after eight pictures that night.
 
 ## Settings (Flow clips, only if the doctor goes back to Flow)
 
