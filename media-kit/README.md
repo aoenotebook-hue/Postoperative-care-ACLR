@@ -1,15 +1,15 @@
 # Media kit: ACL app images and 10-second animations
 
-Everything needed to make the new media in Google Flow / Gemini with a Google AI Pro
-plan, and to put it in the app. This folder is not published (`.vercelignore`).
+Everything needed to make the new media with a Google AI Pro plan (pictures in Flow, clips in
+Google Vids or the Gemini app), and to put it in the app. This folder is not published (`.vercelignore`).
 
 ## Rules
 
 1. **No extra cost.** Use only credits included in the plan. Never press a top-up,
    "buy credits" or upgrade button. Do not use a Gemini API key (billed separately).
    When credits run out, stop and carry on another day.
-2. **Read the credit cost shown before each generation.** Expected: Omni Flash 1.2,
-   720p, 10 seconds = 30 credits. If it shows more, stop and check the settings.
+2. **Read the cost or allowance shown before each generation.** Pictures in Flow must show
+   0 credits. Do not make clips in Flow unless the doctor says so (30 credits each).
 3. **One character everywhere:** the woman already in `images/`. Always attach the
    still listed for the shot. Never describe a new person.
 4. **The doctor checks every clip** before it goes live, above all the anatomy ones.
@@ -17,7 +17,50 @@ plan, and to put it in the app. This folder is not published (`.vercelignore`).
 5. **Do not delete an old file until its replacement is approved.**
 6. Do not remove or blur any AI watermark.
 
-## Settings
+## Current plan (31 Dec 2026)
+
+1. **Pictures: Flow**, 0 credits. Attach the reference woman every time.
+2. **Clips: Google Vids first, then the Gemini app.** Make one test clip, compare, and stop until
+   the doctor chooses. Do not make other clips before that.
+
+**Start pictures must be exactly 16:9 (marked L) or 9:16.** Google's help page says Vids adds black
+bars to any other shape, and the stills in `images/` are 4:5. Make a start picture in Flow for each
+clip, showing the *first* moment of the movement. Leave the app's own stills as they are.
+
+### Test clip: `pre_4` (straight-leg raise)
+
+Chosen because Flow got it wrong (the moving leg swapped partway), so it is a fair test, and because
+the app needs it. The approved `videos/p1_5.mp4` shows the look to match.
+
+**Start picture (Flow, 16:9, 0 credits; attach the reference woman and `images/pre_4.jpg`):**
+
+> Same woman, same room and mat as the reference picture, side view, whole body in frame. She lies on
+> her back. The leg nearest the camera is flat on the mat, knee fully straight, toes pointing up. The
+> far leg is bent with its foot flat on the mat. Arms relaxed by her sides. Photorealistic, no text.
+
+**Clip (Vids > Animate an image, landscape, 10 seconds):**
+
+> Locked camera, one continuous shot. Only the leg nearest the camera moves. She tightens the thigh,
+> keeps that knee completely straight and slowly lifts the leg until its heel is level with the top of
+> the other knee. She holds it still for three seconds, then slowly lowers it flat to the mat. The far
+> leg stays bent with its foot flat on the mat the whole time. Slow, controlled movement at a
+> patient's pace. No text, no speech, no music.
+
+**Pass only if all are true:**
+
+- the same leg moves from start to finish, and the other foot never leaves the mat
+- the knee stays straight, and the heel stops about level with the other knee
+- same face, clothes and room throughout; no extra or bent limbs
+- close to 10 seconds (the import script refuses under 9.5), no black bars, no visible watermark over the leg
+- as sharp as `p1_5.mp4`
+
+**One retake is allowed per tool.** If Vids fails twice, or does not offer 10 seconds, make the same
+clip in the Gemini app with the same picture and prompt. Save as `media-kit/test/pre_4-vids.mp4` and
+`media-kit/test/pre_4-gemini.mp4`; do not put them in `videos/` yet. Write down for each: model name,
+length, size in pixels, whether any allowance or limit was shown, and minutes taken. Delete
+`media-kit/test/` once a tool is chosen.
+
+## Settings (Flow clips, only if the doctor goes back to Flow)
 
 Flow > Frames to Video > start frame = the still named after the shot (`images/<id>.jpg`)
 > Omni Flash 1.2 > 720p > 10 seconds > 1 output. Standing shots: portrait 9:16.
@@ -56,7 +99,7 @@ Their start and end stills are ready in the Flow project.
 **Hidden at the doctor's request (25 Dec 2026):** the old `p3_5` and `p6_4` clips showed the exercise
 wrongly and were deleted. The app shows their stills until correct clips are added.
 
-## Budget
+## Budget (Flow clips only; the current plan does not use these credits)
 
 | Batch | Clips | Credits |
 |---|---|---|
