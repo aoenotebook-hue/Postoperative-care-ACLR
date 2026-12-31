@@ -60,6 +60,18 @@ clip in the Gemini app with the same picture and prompt. Save as `media-kit/test
 length, size in pixels, whether any allowance or limit was shown, and minutes taken. Delete
 `media-kit/test/` once a tool is chosen.
 
+**Result, Google Vids (1 Jan 2027), waiting for the doctor's choice:**
+
+- Model Omni, 1280x720, 24 fps, 10.03 seconds, no black bars, no visible watermark. Each clip took
+  one to three minutes and used "10s" of the Vids allowance. No credits. The total left is not shown.
+- Take 1, started with the leg flat: failed. It lifted the other, bent leg.
+- Take 2, started from `start/pre_4.jpg` with the leg already up: the correct leg was lowered and the
+  other foot stayed on the mat. It rose a little too high first; that part is not used.
+- The final clip is edited from take 2: the lowering played backwards, a hold, then the lowering.
+- **Lesson:** start from the picture that shows the exercise position, and ask for one movement only.
+- Flow's Generate button did not respond to remote control, so start pictures come from the app's own
+  stills, widened to 16:9.
+
 ## Settings (Flow clips, only if the doctor goes back to Flow)
 
 Flow > Frames to Video > start frame = the still named after the shot (`images/<id>.jpg`)
