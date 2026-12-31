@@ -84,7 +84,7 @@ the part of the take that was right.
   with other Vids work on the same account.
 - Crutch walking: check that the crutches move with the *braced* leg, not the good leg.
 
-**New pictures (1 Jan 2027), waiting for the doctor's check.** Start pictures are in `start/`:
+**New pictures, approved by the doctor (1 Jan 2027).** Start pictures are in `start/`:
 
 - `p2_4`: the band is now fixed in front of her and pulls the knee forward.
 - `brace`: one finger under a lower strap, hands off the hinge.
@@ -93,7 +93,14 @@ the part of the take that was right.
 - `acl_care`: joined from `heel_prop`, `pre_5` and `p4_1`. Join its clip from the same three clips
   once `p4_1` has one, so it needs no Vids allowance.
 
-**Still to make:** `acl_graft` and `graft_healing`. Flow stopped with "You've reached your usage
+**Clips still to make:** `p2_4`, `brace`, `meniscus_repair`, `acl_graft`, `graft_healing`, then
+`acl_care`. Prompts are in `prompts/`. Vids showed "0 seconds left" on 1 Jan 2027, with no renewal date.
+
+- `p2_4` take 1 was rejected: the knee never straightened and the heel lifted. Next time start
+  from a picture with the knee already straight, and ask only for a slow release to a slight bend.
+- `blood_clots` reuses `p1_3` (ankle pumps, heel on a towel), so it needs no new clip.
+
+**Pictures still to make:** `acl_graft` and `graft_healing`. Flow stopped with "You've reached your usage
 limit. Please try again later". Do not upgrade; try another day. Flow pictures cost 0 credits but
 still have a limit: it stopped after eight pictures that night.
 
