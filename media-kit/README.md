@@ -1,15 +1,15 @@
 # Media kit: ACL app images and 10-second animations
 
-Everything needed to make the new media in Google Flow / Gemini with a Google AI Pro
-plan, and to put it in the app. This folder is not published (`.vercelignore`).
+Everything needed to make the new media with a Google AI Pro plan (pictures in Flow, clips in
+Google Vids or the Gemini app), and to put it in the app. This folder is not published (`.vercelignore`).
 
 ## Rules
 
 1. **No extra cost.** Use only credits included in the plan. Never press a top-up,
    "buy credits" or upgrade button. Do not use a Gemini API key (billed separately).
    When credits run out, stop and carry on another day.
-2. **Read the credit cost shown before each generation.** Expected: Omni Flash 1.2,
-   720p, 10 seconds = 30 credits. If it shows more, stop and check the settings.
+2. **Read the cost or allowance shown before each generation.** Pictures in Flow must show
+   0 credits. Do not make clips in Flow unless the doctor says so (30 credits each).
 3. **One character everywhere:** the woman already in `images/`. Always attach the
    still listed for the shot. Never describe a new person.
 4. **The doctor checks every clip** before it goes live, above all the anatomy ones.
@@ -17,7 +17,94 @@ plan, and to put it in the app. This folder is not published (`.vercelignore`).
 5. **Do not delete an old file until its replacement is approved.**
 6. Do not remove or blur any AI watermark.
 
-## Settings
+## Current plan (31 Dec 2026)
+
+1. **Pictures: Flow**, 0 credits. Attach the reference woman every time.
+2. **Clips: Google Vids first, then the Gemini app.** Make one test clip, compare, and stop until
+   the doctor chooses. Do not make other clips before that.
+
+**Start pictures must be exactly 16:9 (marked L) or 9:16.** Google's help page says Vids adds black
+bars to any other shape, and the stills in `images/` are 4:5. Make a start picture in Flow for each
+clip, showing the *first* moment of the movement. Leave the app's own stills as they are.
+
+### Test clip: `pre_4` (straight-leg raise)
+
+Chosen because Flow got it wrong (the moving leg swapped partway), so it is a fair test, and because
+the app needs it. The approved `videos/p1_5.mp4` shows the look to match.
+
+**Start picture (Flow, 16:9, 0 credits; attach the reference woman and `images/pre_4.jpg`):**
+
+> Same woman, same room and mat as the reference picture, side view, whole body in frame. She lies on
+> her back. The leg nearest the camera is flat on the mat, knee fully straight, toes pointing up. The
+> far leg is bent with its foot flat on the mat. Arms relaxed by her sides. Photorealistic, no text.
+
+**Clip (Vids > Animate an image, landscape, 10 seconds):**
+
+> Locked camera, one continuous shot. Only the leg nearest the camera moves. She tightens the thigh,
+> keeps that knee completely straight and slowly lifts the leg until its heel is level with the top of
+> the other knee. She holds it still for three seconds, then slowly lowers it flat to the mat. The far
+> leg stays bent with its foot flat on the mat the whole time. Slow, controlled movement at a
+> patient's pace. No text, no speech, no music.
+
+**Pass only if all are true:**
+
+- the same leg moves from start to finish, and the other foot never leaves the mat
+- the knee stays straight, and the heel stops about level with the other knee
+- same face, clothes and room throughout; no extra or bent limbs
+- close to 10 seconds (the import script refuses under 9.5), no black bars, no visible watermark over the leg
+- as sharp as `p1_5.mp4`
+
+**One retake is allowed per tool.** If Vids fails twice, or does not offer 10 seconds, make the same
+clip in the Gemini app with the same picture and prompt. Save as `media-kit/test/pre_4-vids.mp4` and
+`media-kit/test/pre_4-gemini.mp4`; do not put them in `videos/` yet. Write down for each: model name,
+length, size in pixels, whether any allowance or limit was shown, and minutes taken. Delete
+`media-kit/test/` once a tool is chosen.
+
+**Result, Google Vids (1 Jan 2027). The doctor chose Vids for the remaining clips:**
+
+- Model Omni, 1280x720, 24 fps, 10.03 seconds, no black bars, no visible watermark. Each clip took
+  one to three minutes and used "10s" of the Vids allowance. No credits. The total left is not shown.
+- Take 1, started with the leg flat: failed. It lifted the other, bent leg.
+- Take 2, started from `start/pre_4.jpg` with the leg already up: the correct leg was lowered and the
+  other foot stayed on the mat. It rose a little too high first; that part is not used.
+- The final clip is edited from take 2: the lowering played backwards, a hold, then the lowering.
+- **Lesson:** start from the picture that shows the exercise position, and ask for one movement only.
+- Flow's Generate button does not respond to remote control. Set up the prompt, shape and reference
+  remotely, then the doctor presses the arrow. Check for 0 credits each time.
+
+### Vids batch 1 (1 Jan 2027), waiting for the doctor's check
+
+In `videos/`: `pre_4`, `p2_8`, `p2_1`, `p2_5`, `p2_7`, `p1_7`, `crutches_weightbearing`.
+Start pictures are in `start/`. `p1_7`, `crutches_weightbearing` and `p2_1` used a retake that
+started from a frame of the first take. Most clips are edited (reversed, repeated or slowed) from
+the part of the take that was right.
+
+- Standing shots: set **Portrait** before generating. Landscape cuts off the head and feet.
+- Click "Generation settings" to see the allowance: 80 seconds left after this batch. It is shared
+  with other Vids work on the same account.
+- Crutch walking: check that the crutches move with the *braced* leg, not the good leg.
+
+**New pictures, approved by the doctor (1 Jan 2027).** Start pictures are in `start/`:
+
+- `p2_4`: the band is now fixed in front of her and pulls the knee forward.
+- `brace`: one finger under a lower strap, hands off the hinge.
+- `blood_clots`: heel on a towel, nothing under the knee.
+- `meniscus_repair`: sitting, braced knee slightly bent, crutches beside her.
+- `acl_care`: joined from `heel_prop`, `pre_5` and `p4_1`. Join its clip from the same three clips
+  once `p4_1` has one, so it needs no Vids allowance.
+
+**Clips still to make:** `p2_4`, `brace`, `meniscus_repair`, `acl_graft`, `graft_healing`, then
+`acl_care`. Prompts are in `prompts/`. Vids showed "0 seconds left" on 1 Jan 2027, with no renewal date.
+
+- `p2_4` take 1 was rejected: the knee never straightened and the heel lifted. Next time start
+  from a picture with the knee already straight, and ask only for a slow release to a slight bend.
+- `blood_clots` reuses `p1_3` (ankle pumps, heel on a towel), so it needs no new clip.
+
+**Pictures still to make:** `acl_graft` and `graft_healing`. Flow stopped with "You've reached your usage
+limit. Please try again later". Do not upgrade; try another day. Flow pictures cost 0 credits but
+still have a limit: it stopped after eight pictures that night.
+
+## Settings (Flow clips, only if the doctor goes back to Flow)
 
 Flow > Frames to Video > start frame = the still named after the shot (`images/<id>.jpg`)
 > Omni Flash 1.2 > 720p > 10 seconds > 1 output. Standing shots: portrait 9:16.
@@ -56,7 +143,7 @@ Their start and end stills are ready in the Flow project.
 **Hidden at the doctor's request (25 Dec 2026):** the old `p3_5` and `p6_4` clips showed the exercise
 wrongly and were deleted. The app shows their stills until correct clips are added.
 
-## Budget
+## Budget (Flow clips only; the current plan does not use these credits)
 
 | Batch | Clips | Credits |
 |---|---|---|
