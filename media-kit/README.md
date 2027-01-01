@@ -268,6 +268,10 @@ app picture with 380 px of wall or sky added on top, so crop finished clips with
 
 ### Batch C
 
+Start pictures and prompts are ready for 12 of these, made the same way as batch B. `p6_4` reuses
+the `p4_7` clip: its own picture shows bent hips, which is the mistake to avoid in this exercise.
+Google Vids showed 500 seconds left on 1 Jan 2027 at 15:39 (Bangkok), so use Vids for both batches.
+
 | File | | Movement |
 |---|---|---|
 | `p5_1` | | Three repeated low jumps with quiet, controlled landings |
