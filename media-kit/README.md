@@ -97,12 +97,12 @@ the part of the take that was right.
 no visible watermark. One clip took current usage from 7% to 13% and weekly usage from 14% to 15%.
 Keep "Extra usage" off. Check gemini.google.com/usage before and after.
 
-**Clip still to make:** `graft_healing`. Gemini's "Create videos" was limited until 6:34 PM on
-1 Jan 2027. When it is made, turn its picture in the "About Your ACL Injury" card into a play button.
-`acl_care` follows once `p4_1` has a clip.
+**All graft clips are made.** `acl_care` follows once `p4_1` has a clip.
 
+- `graft_healing` was made without AI allowance: `graft_healing.py` repaints the vessels out of the
+  approved picture, then grows them back from both tunnels.
 - `acl_graft` was made backwards: Gemini pulled the graft out of the finished picture, then
-  5.7 to 8.6 s was reversed and slowed 2.6 times. Make `graft_healing` the same way.
+  5.7 to 8.6 s was reversed and slowed 2.6 times.
 - `p2_4` worked in Gemini on the first try, once the prompt asked for a clear bent-to-straight change.
 - `meniscus_repair`: take 2, using only 2.6 to 3.5 s, slowed four times and reversed. Later frames
   bend the knee close to 90 degrees and lift the heel, so do not use them.
