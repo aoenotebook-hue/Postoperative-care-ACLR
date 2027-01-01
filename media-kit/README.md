@@ -93,7 +93,11 @@ the part of the take that was right.
 - `acl_care`: joined from `heel_prop`, `pre_5` and `p4_1`. Join its clip from the same three clips
   once `p4_1` has one, so it needs no Vids allowance.
 
-**Clips still to make:** `p2_4`, `brace`, `meniscus_repair`, `acl_graft`, `graft_healing`, then
+**Gemini app works too (1 Jan 2027).** `brace` was made there with Create videos: 10 s, 1280x720,
+no visible watermark. One clip took current usage from 7% to 13% and weekly usage from 14% to 15%.
+Keep "Extra usage" off. Check gemini.google.com/usage before and after.
+
+**Clips still to make:** `p2_4`, `meniscus_repair`, `acl_graft`, `graft_healing`, then
 `acl_care`. Prompts are in `prompts/`. Vids showed "0 seconds left" on 1 Jan 2027, with no renewal date.
 
 - `p2_4` take 1 was rejected: the knee never straightened and the heel lifted. Next time start
