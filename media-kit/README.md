@@ -97,17 +97,20 @@ the part of the take that was right.
 no visible watermark. One clip took current usage from 7% to 13% and weekly usage from 14% to 15%.
 Keep "Extra usage" off. Check gemini.google.com/usage before and after.
 
-**Clips still to make:** `acl_graft`, `graft_healing` (pictures first), then `acl_care`.
+**Clip still to make:** `graft_healing`. Gemini's "Create videos" was limited until 6:34 PM on
+1 Jan 2027. When it is made, turn its picture in the "About Your ACL Injury" card into a play button.
+`acl_care` follows once `p4_1` has a clip.
 
+- `acl_graft` was made backwards: Gemini pulled the graft out of the finished picture, then
+  5.7 to 8.6 s was reversed and slowed 2.6 times. Make `graft_healing` the same way.
 - `p2_4` worked in Gemini on the first try, once the prompt asked for a clear bent-to-straight change.
 - `meniscus_repair`: take 2, using only 2.6 to 3.5 s, slowed four times and reversed. Later frames
   bend the knee close to 90 degrees and lift the heel, so do not use them.
 - These three takes moved Gemini's current usage from 13% to 42%, about 10% each.
 - `blood_clots` reuses `p1_3` (ankle pumps, heel on a towel), so it needs no new clip.
 
-**Pictures still to make:** `acl_graft` and `graft_healing`. Flow stopped with "You've reached your usage
-limit. Please try again later". Do not upgrade; try another day. Flow pictures cost 0 credits but
-still have a limit: it stopped after eight pictures that night.
+**Graft pictures:** both were made with Gemini's "Create images" by editing `acl_anatomy.jpg`, so the
+knee matches. Approved by the doctor. Two pictures took about 3% of current usage.
 
 ## Settings (Flow clips, only if the doctor goes back to Flow)
 
