@@ -274,7 +274,9 @@ app picture with 380 px of wall or sky added on top, so crop finished clips with
 **All clips are made** (Google Vids, 1 Jan 2027, 2 retakes; about 170 of 500 seconds left).
 
 Start pictures and prompts are ready for 12 of these, made the same way as batch B. `p6_4` reuses
-the `p4_7` clip: its own picture shows bent hips, which is the mistake to avoid in this exercise.
+the `p4_7` clip and, since 1 Jan 2027, its picture: the old one showed bent hips, which is the mistake
+to avoid in this exercise. The `p3_4` picture is now a frame from its clip (at 2 s), because the old one
+showed the knee nearly straight, past the 40 degree limit.
 Google Vids showed 500 seconds left on 1 Jan 2027 at 15:39 (Bangkok), so use Vids for both batches.
 
 | File | | Movement |
