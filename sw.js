@@ -4,7 +4,8 @@
 // Network-first: when online, patients always get the latest deployment —
 // the cache is only ever a fallback, so an update can never be stuck behind
 // a stale copy. Bump CACHE only if the caching logic itself changes.
-const CACHE = 'aclr-v1';
+const CACHE_PREFIX = 'aclr-';
+const CACHE = CACHE_PREFIX + 'v1';
 const CORE = [
   './',
   './index.html',
@@ -23,9 +24,11 @@ self.addEventListener('install', event => {
 });
 
 self.addEventListener('activate', event => {
+  // On GitHub Pages the clinic's other apps share this origin and its caches,
+  // so only ever delete this app's own.
   event.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => k.startsWith(CACHE_PREFIX) && k !== CACHE).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
