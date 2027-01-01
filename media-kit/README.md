@@ -93,16 +93,24 @@ the part of the take that was right.
 - `acl_care`: joined from `heel_prop`, `pre_5` and `p4_1`. Join its clip from the same three clips
   once `p4_1` has one, so it needs no Vids allowance.
 
-**Clips still to make:** `p2_4`, `brace`, `meniscus_repair`, `acl_graft`, `graft_healing`, then
-`acl_care`. Prompts are in `prompts/`. Vids showed "0 seconds left" on 1 Jan 2027, with no renewal date.
+**Gemini app works too (1 Jan 2027).** `brace` was made there with Create videos: 10 s, 1280x720,
+no visible watermark. One clip took current usage from 7% to 13% and weekly usage from 14% to 15%.
+Keep "Extra usage" off. Check gemini.google.com/usage before and after.
 
-- `p2_4` take 1 was rejected: the knee never straightened and the heel lifted. Next time start
-  from a picture with the knee already straight, and ask only for a slow release to a slight bend.
+**All graft clips are made,** and `acl_care` is joined from `heel_prop`, `pre_5` and `p4_1` (three panels side by side, like its picture).
+
+- `graft_healing` was made without AI allowance: `graft_healing.py` repaints the vessels out of the
+  approved picture, then grows them back from both tunnels.
+- `acl_graft` was made backwards: Gemini pulled the graft out of the finished picture, then
+  5.7 to 8.6 s was reversed and slowed 2.6 times.
+- `p2_4` worked in Gemini on the first try, once the prompt asked for a clear bent-to-straight change.
+- `meniscus_repair`: take 2, using only 2.6 to 3.5 s, slowed four times and reversed. Later frames
+  bend the knee close to 90 degrees and lift the heel, so do not use them.
+- These three takes moved Gemini's current usage from 13% to 42%, about 10% each.
 - `blood_clots` reuses `p1_3` (ankle pumps, heel on a towel), so it needs no new clip.
 
-**Pictures still to make:** `acl_graft` and `graft_healing`. Flow stopped with "You've reached your usage
-limit. Please try again later". Do not upgrade; try another day. Flow pictures cost 0 credits but
-still have a limit: it stopped after eight pictures that night.
+**Graft pictures:** both were made with Gemini's "Create images" by editing `acl_anatomy.jpg`, so the
+knee matches. Approved by the doctor. Two pictures took about 3% of current usage.
 
 ## Settings (Flow clips, only if the doctor goes back to Flow)
 
@@ -235,6 +243,14 @@ Prompt = the movement below + the matching text block above.
 
 ### Batch B
 
+**All 15 clips are made** (Google Vids, 1 Jan 2027, 4 retakes). `p3_3`, `p3_4`, `p3_6` and `p4_7` use
+only the correct part of the take, slowed and played there and back. `p4_1` joins two takes.
+
+Start pictures (`start/`) and prompts (`prompts/`) are ready for all 15. Each start picture is the
+app picture with 380 px of wall or sky added on top, so crop finished clips with
+`crop=720:900:0:380` to match the app picture. In `p3_4` use only the part between 90 and about
+45 degrees: the start picture looks straighter than the 40-degree limit.
+
 | File | | Movement |
 |---|---|---|
 | `p3_1` | L | Presses with the operated leg alone, stops just short of locked straight, returns slowly |
@@ -254,6 +270,12 @@ Prompt = the movement below + the matching text block above.
 | `p4_7` | L | Ankles held; body in **one straight line from knee to head, hips not bending**; lowers slowly, catches with the hands |
 
 ### Batch C
+
+**All clips are made** (Google Vids, 1 Jan 2027, 2 retakes; about 170 of 500 seconds left).
+
+Start pictures and prompts are ready for 12 of these, made the same way as batch B. `p6_4` reuses
+the `p4_7` clip: its own picture shows bent hips, which is the mistake to avoid in this exercise.
+Google Vids showed 500 seconds left on 1 Jan 2027 at 15:39 (Bangkok), so use Vids for both batches.
 
 | File | | Movement |
 |---|---|---|
@@ -284,5 +306,4 @@ It checks names and length, removes sound, compresses, and overwrites the old fi
 the same name in `videos/` or `images/`. Commit on a branch, never on `main`; the doctor
 watches every clip in the preview before merging.
 
-The "About Your ACL Injury" card plays `acl_anatomy.mp4`. Clips for `acl_care`, `acl_graft`
-and `graft_healing` still need a button there (copy the `about-acl-play` one in `index.html`).
+The "About Your ACL Injury" card plays `acl_anatomy`, `acl_graft`, `graft_healing` and `acl_care`.
