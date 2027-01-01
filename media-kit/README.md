@@ -243,6 +243,11 @@ Prompt = the movement below + the matching text block above.
 
 ### Batch B
 
+Start pictures (`start/`) and prompts (`prompts/`) are ready for all 15. Each start picture is the
+app picture with 380 px of wall or sky added on top, so crop finished clips with
+`crop=720:900:0:380` to match the app picture. In `p3_4` use only the part between 90 and about
+45 degrees: the start picture looks straighter than the 40-degree limit.
+
 | File | | Movement |
 |---|---|---|
 | `p3_1` | L | Presses with the operated leg alone, stops just short of locked straight, returns slowly |
