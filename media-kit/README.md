@@ -97,11 +97,12 @@ the part of the take that was right.
 no visible watermark. One clip took current usage from 7% to 13% and weekly usage from 14% to 15%.
 Keep "Extra usage" off. Check gemini.google.com/usage before and after.
 
-**Clips still to make:** `p2_4`, `meniscus_repair`, `acl_graft`, `graft_healing`, then
-`acl_care`. Prompts are in `prompts/`. Vids showed "0 seconds left" on 1 Jan 2027, with no renewal date.
+**Clips still to make:** `acl_graft`, `graft_healing` (pictures first), then `acl_care`.
 
-- `p2_4` take 1 was rejected: the knee never straightened and the heel lifted. Next time start
-  from a picture with the knee already straight, and ask only for a slow release to a slight bend.
+- `p2_4` worked in Gemini on the first try, once the prompt asked for a clear bent-to-straight change.
+- `meniscus_repair`: take 2, using only 2.6 to 3.5 s, slowed four times and reversed. Later frames
+  bend the knee close to 90 degrees and lift the heel, so do not use them.
+- These three takes moved Gemini's current usage from 13% to 42%, about 10% each.
 - `blood_clots` reuses `p1_3` (ankle pumps, heel on a towel), so it needs no new clip.
 
 **Pictures still to make:** `acl_graft` and `graft_healing`. Flow stopped with "You've reached your usage
